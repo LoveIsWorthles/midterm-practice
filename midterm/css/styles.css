@@ -5,6 +5,7 @@ body {
 }
 .wrapper {
     width: 720px;
+    margin: 0 auto;
 }
 .header {
     margin: 40px 0px 20px 0px;
@@ -56,4 +57,19 @@ figcaption {
     top: 100%;
     left: 50%; 
     transform: translate(-50%, -50%); 
+}
+
+@media (max-width: 768px) {
+    .wrapper {
+        width: 100%;
+    }
+
+    .header {
+        text-align: center;
+    }
+
+    .entry {
+        float: none;
+        margin: 10px auto;
+    }
 }
